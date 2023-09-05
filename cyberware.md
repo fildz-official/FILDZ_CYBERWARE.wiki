@@ -1,10 +1,14 @@
 # Properties
 ## fullname
 Displays the entire name of the cyberware e.g., "OLED DISPLAY 0.96” 128x64 REV 1.0".
+
+`cyberos.cyberware.fullname`
 ## type
 Defines the cyberware type e.g., "BUTTON".
+`cyberos.cyberware.type`
 ## id
-Unique ID of the cyberware e.g., "OF889A".
+Unique ID of the cyberware e.g., b'OF889A'.
+`cyberos.cyberware.id`
 ## name
 Combines _type_ and _id_. Used for AP SSID e.g., "BUTTON-OF889A".
 ## version
