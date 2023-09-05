@@ -30,7 +30,7 @@ Display real-time status of the cyberware e.g., "OK", "PAIRING". Status is displ
 `cyberos.cyberware.status`
 
 ## mac_private
-Private MAC address e.g., "b'\x9c\x9c\x1f\xXX\xXX\xXX'". This MAC address is set on the STA interface and is used for communication between paired cyberwares.
+Private MAC address e.g., b'\x9c\x9c\x1f\xXX\xXX\xXX'. This MAC address is set on the STA interface and is used for communication between paired cyberwares.
 
 `cyberos.cyberware.mac_private`
 
