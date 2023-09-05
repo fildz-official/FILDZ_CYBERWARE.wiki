@@ -8,10 +8,17 @@ Unique ID of the cyberware e.g., "OF889A".
 ## name
 Combines _type_ and _id_. Used for AP SSID e.g., "BUTTON-OF889A".
 ## version
+Version of the cyberware e.g., "1.0".
 ## status
+Display real-time status of the cyberware e.g., "OK", "PAIRING". Status is displayed when the user is connected to cyberware via the web console.
 ## mac_private
+Private MAC address e.g., "b'\x9c\x9c\x1f\xXX\xXX\xXX'". This MAC address is set on the STA interface and is used for communication between paired cyberwares.
+## mac_private_str
+Private MAC address as string e.g., "9C:9C:1F:XX:XX:XX".
 ## mac_public
+Public MAC address b'\x9e\x9c\x1f\x00\x00\x00'. This MAC address is hardcoded to every cyberware and set on the AP interface. It is used for just one thing - pairing. When cyberware starts to send pairing requests, it is sending them to a public MAC address.
 ## mac_public_str
+Public MAC address as string "9E:9C:1F:00:00:00".
 ## power_button
 ## buzzer
 ## pixel
