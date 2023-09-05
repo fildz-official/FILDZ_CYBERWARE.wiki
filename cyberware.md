@@ -22,7 +22,8 @@ Version of the cyberware e.g., "1.0".
 
 ## status
 Display real-time status of the cyberware e.g., "OK", "PAIRING". Status is displayed when the user is connected to cyberware via the web console.  
-`cyberos.cyberware.status`
+`cyberos.cyberware.status`  
+`cyberos.cyberware.status = value`
 
 ## mac_private
 Private MAC address e.g., b'\x9c\x9c\x1f\xXX\xXX\xXX'. This MAC address is set on the STA interface and is used for communication between paired cyberwares.  
