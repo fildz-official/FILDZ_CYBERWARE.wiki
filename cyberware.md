@@ -16,9 +16,12 @@ Private MAC address e.g., "b'\x9c\x9c\x1f\xXX\xXX\xXX'". This MAC address is set
 ## mac_private_str
 Private MAC address as string e.g., "9C:9C:1F:XX:XX:XX".
 ## mac_public
-Public MAC address b'\x9e\x9c\x1f\x00\x00\x00'. This MAC address is hardcoded to every cyberware and set on the AP interface. It is used for just one thing - pairing. When cyberware starts to send pairing requests, it is sending them to a public MAC address.
+Public MAC address bytearray(b'\x9e\x9c\x1f\x00\x00\x00'). This MAC address is hardcoded to every cyberware and set on the AP interface. It is used for just one thing - pairing. When cyberware starts to send pairing requests, it is sending them to a public MAC address.
 ## mac_public_str
 Public MAC address as string "9E:9C:1F:00:00:00".
 ## power_button
+Single power button that is integrated into every cyberware. Primarily used for pairing and to enable/disable AP.
 ## buzzer
+Single buzzer that is integrated into every cyberware. Primarily used to notify user when cyberware is powered on, on successful pairing etc.
 ## pixel
+Single WS2812 that is integrated into every cyberware. Primarily used to identify the module AP via blinking colors.
