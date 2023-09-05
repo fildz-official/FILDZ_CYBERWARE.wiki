@@ -18,6 +18,7 @@ Unique ID of the cyberware e.g., b'OF889A'.
 Combines _type_ and _id_. Used for AP SSID e.g., "BUTTON-OF889A".
 
 `cyberos.cyberware.name`
+`cyberos.cyberware.name = value`
 
 ## version
 Version of the cyberware e.g., "1.0".
